@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Apex Discord Bot (F1 Live Timing, Notes & Agenda)
 
 An asynchronous Discord bot built with `discord.py` that provides real-time Formula 1 race control alerts, F1 season/standings/weather commands, a persistent notes system, a scheduled agenda with automatic reminders, and server member welcome/presence logging.
@@ -131,6 +130,3 @@ python bot.py
 ```bash
 docker compose up -d --build
 ```
-=======
-# PersonalDiscorBot-DrGrazegmanBot
->>>>>>> fef26f9af3b70f4fb10437bec05c7eaedbbdeb49
